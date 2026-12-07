@@ -1,0 +1,24 @@
+{
+  "name": "lookuptax",
+  "version": "1.0.0",
+  "description": "Validate business tax IDs and VAT numbers in 100+ countries against official registers, one at a time or a whole vendor list.",
+  "author": {
+    "name": "LookupTax",
+    "email": "support@lookuptax.com",
+    "url": "https://lookuptax.com"
+  },
+  "homepage": "https://lookuptax.com/mcp",
+  "repository": "https://github.com/lookuptax/lookuptax-mcp",
+  "license": "MIT",
+  "keywords": [
+    "vat",
+    "tax-id",
+    "gst",
+    "abn",
+    "vies",
+    "kyb",
+    "vendor-onboarding",
+    "invoicing"
+  ],
+  "privacyPolicyUrl": "https://lookuptax.com/privacy"
+}

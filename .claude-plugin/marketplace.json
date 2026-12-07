@@ -1,0 +1,17 @@
+{
+  "name": "lookuptax",
+  "owner": {
+    "name": "LookupTax",
+    "email": "support@lookuptax.com"
+  },
+  "metadata": {
+    "description": "LookupTax plugins for Claude: validate business tax IDs and VAT numbers against official registers."
+  },
+  "plugins": [
+    {
+      "name": "lookuptax",
+      "source": "./",
+      "description": "Validate business tax IDs and VAT numbers in 100+ countries against official registers."
+    }
+  ]
+}
